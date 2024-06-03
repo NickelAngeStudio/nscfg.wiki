@@ -1,0 +1,3 @@
+## [1. Features](Features)<br>[2. Getting started](Getting-started)<br>[3. Syntax](Syntax)<br>[4. Customization](Customization)<br>[5. Documentation](Documentation)<br>[6. Examples](Examples)<br>[7. Cheat sheet](Cheat-sheet)<br>[8. Troubleshooting](Troubleshooting)
+
+[![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/NickelAngeStudio) 
